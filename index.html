@@ -1,0 +1,256 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sauceprod · Портфолио — Видеограф</title>
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth;color-scheme:dark}body{margin:0;background:#060607;color:#f6f6f6;font:clamp(16px,1.48vw,24px) Arial,sans-serif;overflow-x:clip}button,a{color:inherit;background:none;border:0;text-decoration:none;font:inherit;cursor:pointer;padding:0;transition:.3s}button:hover,a:hover{opacity:.72}header,.row,nav{display:flex;align-items:center;justify-content:space-between}header{position:absolute;z-index:5;width:100%;padding:3vw}nav{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;gap:1vw}nav a{padding:.55em 1.15em;color:#bbb}.selected,nav a:hover{color:white;border-radius:8px;box-shadow:inset 0 0 0 1px #999;background:linear-gradient(#ffffff26,#ffffff04)}
+#hero{--size:min(100vw,134svh);height:calc(var(--size)*.646 + 45svh);background:linear-gradient(#ffffff0e 1px,transparent 1px),linear-gradient(90deg,#ffffff0e 1px,transparent 1px),radial-gradient(#131419,#060607 69%);background-size:4vw 4vw,4vw 4vw,auto}
+#stage{position:sticky;top:0;height:calc(var(--size)*.646);overflow:clip;display:grid;place-items:center}
+#rise{width:var(--size);aspect-ratio:1254/810;animation:up 1.15s cubic-bezier(.2,.8,.25,1) both;perspective:1500px;container-type:inline-size}
+@keyframes up{from{transform:translateY(100%);opacity:0}}
+#folder,#cover,#hand,#folder svg,#inside{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#folder{transition:transform .35s ease-out;filter:drop-shadow(0 20px 19px #0009)}
+#cover{transform-origin:50% 76%;transform:perspective(110cqw) rotateX(calc(-73deg * var(--p,0)))}
+#hand{transform:translate( calc(17% * var(--p,0)),calc(38% * var(--p,0)))}
+.type{position:absolute;left:26%;top:36.4%;font-size:1.55cqw;letter-spacing:-.03em}
+h1{font-size:8.55cqw;letter-spacing:-.085em;line-height:1;margin:.09em 0 .32em -.052em}
+#play,form button{background:#eee;color:#101010;border-radius:99px;font-weight:bold;padding:.74em 1.4em;pointer-events:auto;font-size:.95em}
+#play:hover{opacity:1;transform:scale(1.055);box-shadow:0 0 30px #fff3}
+#inside{overflow:hidden;clip-path:inset(0 23% 25% 23%)}
+.poster{display:block;position:relative;overflow:hidden;aspect-ratio:390/253;background:url(portfolio-0.png) var(--x) 92.81%/321.54% auto}
+#inside .poster{position:absolute;width:24%;left:38%;top:37%;transform:translate(calc(var(--i)*55%),calc(-88% * var(--p,0))) rotate(calc(var(--i)*9deg));box-shadow:0 0 20px black;border-radius:.5vw}
+main>section:not(#hero){padding:5vw 3vw;border-bottom:1px solid #292929}h2{font-size:clamp(28px,3.8vw,80px);letter-spacing:-.055em;margin:0}#cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1vw;margin-top:2.6vw}#cards button{text-align:left;font-size:1.2em}#cards button:hover{opacity:1}#cards .poster{margin-bottom:.55em}
+.poster video{width:100%;height:100%;object-fit:cover;opacity:0;transition:.45s}.poster video.active{opacity:1}#cards .poster:after{content:'▶';position:absolute;bottom:7%;left:5%;text-shadow:0 1px 5px #111}
+#about,#services,#contact{display:grid;grid-template-columns:1fr 1fr;gap:2em}p,details{font-size:1.4em;line-height:1.37;margin:0;letter-spacing:-.03em}details{font-size:1em;color:#ccc;padding:1em 0;border-bottom:1px solid #333}summary{cursor:pointer;font-size:1.35em;color:white}textarea{width:100%;font:inherit;background:#141414;padding:1em;border:1px solid #444;border-radius:10px;min-height:8em;margin-bottom:1em}small{display:block;color:#aaa;margin:1em 0}
+dialog{background:black;color:white;border:0;padding:0;max-width:none;max-height:none;width:100%;height:100%}dialog video{width:100%;height:100%;object-fit:contain}#closeBtn,#caption{position:absolute;z-index:3;top:20px;right:20px;font-size:32px;background:#111b;border-radius:100px;width:48px;height:48px}#caption{left:20px;width:auto;font-size:16px;padding:15px;right:auto}body:has(dialog[open]){overflow:hidden}
+@media(min-aspect-ratio: 27/20){#hand{mask-image:linear-gradient(to right,black 88%,transparent)}}
+@media(max-width:760px){header{padding:18px 5%}nav{top:73px;font-size:14px}nav a{padding:.5em .7em}#hero{--size:160vw;padding-top:95px;height:calc(104vw + 95px + 40svh);background-size:9vw 9vw,9vw 9vw,auto}#stage{display:block}#rise{margin-left:-30vw}.type{font-size:2cqw;top:35%}#play{font-size:2.15cqw}#cards,#about,#services,#contact{grid-template-columns:1fr;gap:24px}#cards{margin-top:24px}.row button{font-size:14px}.row h2{font-size:6vw}main>section:not(#hero){padding:36px 5%}p{font-size:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#rise{animation:none}#hero{height:auto}#stage{position:relative}}
+#hand{opacity:clamp(0,calc(1.6 - 2 * var(--p,0)),1)}h1{letter-spacing:-.068em;font-size:9.25cqw;margin-bottom:.23em}#inside{clip-path:inset(0 23% 25% 23%)}@media(min-width:761px) and (max-width:970px){nav{left:44%}nav a{padding:.5em .7em}}
+.socials{display:flex;flex-wrap:wrap;gap:12px;margin-top:1.75em}.socials a{display:flex;align-items:center;gap:9px;font-size:16px;border:1px solid #494949;background:linear-gradient(155deg,#252525,#0c0c0c);border-radius:30px;padding:12px 17px}.socials a:hover,.socials a:focus-visible{opacity:1;border-color:#aaa;transform:translateY(-3px)}.socials [aria-disabled]{cursor:default}@media(max-width:550px){.socials{justify-content:space-between;gap:5px}.socials a{flex:1;flex-direction:column;font-size:14px;padding:13px 4px;border-radius:16px}}
+#contact{display:block}#contact .socials{margin:0;justify-content:center;gap:20px}#contact .socials a{flex:none;justify-content:center;width:56px;height:56px;padding:0;border-radius:50%}
+#contact h2{text-align:center;margin-bottom:.65em}
+@media(min-width:761px){#cards{grid-template-columns:repeat(4,1fr)}}
+.album{display:grid;place-items:center;aspect-ratio:390/253;margin-bottom:.55em;background:radial-gradient(ellipse at 38% 25%,#343437,#111114 80%)}
+.photoFolder{position:relative;width:49%;aspect-ratio:1.55;border-radius:8px;background:linear-gradient(145deg,#aaa,#363639);box-shadow:0 12px 20px #0008;transform:translateY(5%);perspective:400px}
+.photoFolder:before{content:'';position:absolute;top:-11%;right:0;width:43%;height:22%;background:#666;border-radius:8px 8px 0 0}
+.photoFolder svg{position:absolute;bottom:0;width:100%;height:88%;padding:12%;border-radius:8px;background:linear-gradient(150deg,#444,#09090a);border:1px solid #888;transform-origin:bottom;transition:transform .35s}
+button:is(:hover,:focus-visible) .photoFolder svg{transform:rotateX(-32deg)}
+#gallery[open]{display:grid;place-items:center;text-align:center;background:#101012}
+#gallery p{font-size:1em;color:#bbb;margin:1.5em 0}
+#gallery button{padding:.75em 1.5em;border:1px solid #777;border-radius:30px}
+.brand{display:block;width:100%;aspect-ratio:1;background:var(--logo) center/contain no-repeat}
+header>a:first-child{width:clamp(60px,5.5vw,88px);position:absolute;left:2.55%;transition:transform .35s}
+header>a:first-child:hover{opacity:1;transform:scale(1.09) rotate(-4deg)}
+header{justify-content:flex-end;min-height:84px}
+.stamp{position:absolute;top:26.8%;right:25.2%;width:9%;filter:drop-shadow(0 -1px 1px #000) drop-shadow(0 1px .4px #ffffff45)}
+.stamp .brand{mask:var(--logo) center/contain no-repeat;background:linear-gradient(115deg,#666970 12%,#b5b7ba 36%,#fff 48%,#939598 60%,#58595a 83%);background-size:230% 100%;background-position:var(--shine,32%) 0;transition:background-position .32s ease-out}
+@media(max-width:760px){header>a:first-child{left:4%;width:58px}header{min-height:72px}}
+#intro{position:fixed;inset:0;z-index:100;background:#030304;display:grid;place-items:center;overflow:hidden;animation:fadeIntro .64s 1.87s ease-in-out forwards}
+.opening{position:relative;width:min(78vw,52svh,470px);aspect-ratio:1;animation:focusLogo 1.65s cubic-bezier(.15,.65,.25,1) both}
+.opening .brand{position:absolute;inset:0;background:var(--logo) center/contain no-repeat}
+.flash{position:absolute;top:42%;left:31%;width:180vmax;height:180vmax;border-radius:50%;background:radial-gradient(circle,#fff 0%,#f7faffee 10%,#d1e2ff88 32%,transparent 68%);animation:lens .77s 1.46s both}
+.flash:before{content:'';position:absolute;inset:49.92% 20%;background:linear-gradient(90deg,transparent,white,transparent);filter:blur(2px)}
+#skipIntro{position:absolute;bottom:max(4vh,24px);right:4vw;padding:12px 18px;font-size:14px;color:#ddd;border:1px solid #ffffff40;border-radius:40px;background:#1118}
+@keyframes develop{from{opacity:0;filter:blur(10px)}to{opacity:1;filter:blur(0)}}
+@keyframes focusLogo{from{transform:perspective(900px) rotateY(-19deg) rotateX(7deg) scale(1.13)}to{transform:perspective(900px) rotateY(0deg) rotateX(0deg) scale(1)}}
+@keyframes lens{0%{opacity:0;transform:translate(-50%,-50%) scale(.008)}35%{opacity:1;transform:translate(-50%,-50%) scale(.06)}62%{opacity:.94;transform:translate(-50%,-50%) scale(1.4)}100%{opacity:0;transform:translate(-50%,-50%) scale(2)}}
+@keyframes fadeIntro{to{opacity:0;visibility:hidden}}
+@media(prefers-reduced-motion:no-preference){body:has(#intro) #rise{animation-delay:1.9s}}
+@media(prefers-reduced-motion:reduce){#intro{display:none}}
+
+:root{--logo:url(portfolio-1.png)}.opening{filter:drop-shadow(0 1px 0 #989ba0) drop-shadow(0 2px 0 #565a63) drop-shadow(0 5px 8px #0009)}
+.opening .brand{animation:develop 1.04s both}
+
+#play{display:inline-block}
+#cards.stills{grid-template-columns:repeat(12,minmax(0,1fr));gap:2.5vw 1.2vw}
+#cards.stills button{grid-column:span 4;font-size:clamp(15px,1.3vw,23px);overflow:hidden}
+#cards.stills button:nth-child(n+4){grid-column:span 6}
+.stills img{width:100%;display:block;aspect-ratio:4/5;object-fit:cover;margin-bottom:12px;transition:filter .4s}
+.stills button:nth-child(n+4) img{aspect-ratio:16/9}
+.stills button:hover img{filter:brightness(1.16)}
+@media(max-width:700px){#cards.stills button:nth-child(n){grid-column:span 12;margin-bottom:18px}}
+#cards button{overflow-wrap:anywhere}#cards small{margin:.4em 0;font-size:16px}#cards .poster video,#inside video{object-fit:cover}#works .row{flex-wrap:wrap;gap:15px}.poster{transition:filter .3s,transform .3s}button:hover .poster{filter:brightness(1.15);transform:translateY(-3px)}</style>
+<body id="home"><div id="intro"><div class="opening" aria-hidden="true"><i class="brand"></i><i class="flash"></i></div><button id="skipIntro">Пропустить</button></div><header><a href="#home" aria-label="Главная"><span class="brand" aria-hidden="true"></span></a>
+<nav><a href="#home" class="selected">Главная</a><a href="#works">Работы</a><a href="#about">Обо мне</a><a href="#contact">Контакты</a></nav><a href="#contact">Обсудить съёмку ↗</a></header>
+<main><section id="hero"><div id="stage"><div id="rise"><div id="folder">
+<svg viewBox="0 0 1254 810"><defs><clipPath id="back"><path d="M276 610V191Q276 164 304 164H750Q760 164 767 145Q772 127 792 127H947Q976 127 976 156V610Z"/></clipPath></defs><image href="portfolio-0.png" width="1254" height="1254" clip-path="url(#back)"/><rect x="279" y="266" width="695" height="345" fill="#222225"/></svg>
+<div id="inside"></div>
+<div id="cover"><svg viewBox="0 0 1254 810"><defs>
+<linearGradient id="shade" x2="1" y2=".6"><stop stop-color="#393939"/><stop offset=".46" stop-color="#19191a"/><stop offset="1" stop-color="#080809"/></linearGradient>
+<linearGradient id="edge" x2=".8" y2=".65"><stop stop-color="#ddd"/><stop offset="1" stop-color="#181818"/></linearGradient>
+<path id="shape" d="M276 615V278Q276 247 302 247H548Q568 247 574 229Q579 213 600 213H946Q973 213 973 241V615Z"/>
+<radialGradient id="glow"><stop stop-color="white" stop-opacity=".16"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+</defs><use href="#shape" fill="url(#shade)" stroke="url(#edge)" stroke-width="1.6"/><use href="#shape" fill="url(#glow)"/></svg>
+<span class="stamp" aria-hidden="true"><span class="brand"></span></span><div class="type">Sauceprod　/　Видеограф<h1>Портфолио</h1><a id="play" href="#works">Смотреть работы</a></div></div>
+<svg id="hand" viewBox="0 0 1254 810"><defs><clipPath id="cut"><path d="M632 598L650 530L665 492Q691 489 684 526L674 589L708 609L714 608L718 542L771 439Q799 436 791 464L760 537L816 459Q841 458 829 484L790 555L783 611L797 568L845 501Q866 502 853 527L828 581L823 610L837 625L902 624Q927 627 947 650Q989 672 1254 695V809H1150L933 740Q855 710 721 679Q709 675 708 657Q624 616 632 598Z"/></clipPath></defs><image href="portfolio-0.png" width="1254" height="1254" clip-path="url(#cut)"/></svg>
+</div></div></div></section>
+<section id="works"><div class="row"><h2>Избранные работы</h2><button id="all">Все проекты ↗</button></div><div id="cards"></div></section>
+<section id="about"><h2>Обо мне</h2><p>Я видеограф и режиссёр монтажа. Снимаю людей, бренды и музыку. В каждом проекте ищу свой ритм — от едва заметного движения в портрете до резкой смены планов в клипе.</p></section>
+<section id="services"><h2>Услуги</h2><div><details><summary>Съёмка</summary>Подбираю локацию, свет и ракурсы под задачу проекта.</details><details><summary>Монтаж</summary>Отбираю дубли, собираю историю и работаю со звуком и цветом.</details><details><summary>Видео под ключ</summary>От идеи и раскадровки до готового ролика для нужной площадки.</details></div></section>
+<section id="contact"><div><h2>Контакты</h2><div class="socials"><a aria-label="Telegram" aria-disabled="true" title="Telegram · Ссылка пока не добавлена"><svg aria-hidden="true" width="25" height="25" viewBox="0 0 24 24" fill="currentColor"><path d="M21.8 3.3c-.3-.3-.8-.3-1.6 0L2.7 10.1c-1.8.7-1.8 1.6-.3 2.1l4.6 1.5 10.6-6.8c.5-.3.9-.1.5.3L9.5 15l-.3 4.5c.5 0 .8-.2 1.1-.5l2.4-2.3 4.9 3.6c1 .7 1.7.4 2-.9l2.6-14.2c.2-1 .1-1.6-.4-1.9Z"/></svg></a><a aria-label="ВКонтакте" aria-disabled="true" title="ВКонтакте · Ссылка пока не добавлена"><svg aria-hidden="true" width="25" height="25" viewBox="0 0 24 24" fill="currentColor"><path d="M1 5h4.1c.3 5.1 2.3 7.6 3.9 8.3V5h3.9v4.8c1.6-.2 3.4-2.4 4-4.8h4c-.5 2.9-2.5 5.1-4 6 1.5.7 4.1 2.6 5.2 7.1H18c-.8-2.5-2.6-4.5-5.1-4.8v4.8h-.5C5.4 18.1 1.4 13.3 1 5Z"/></svg></a><a aria-label="Instagram" aria-disabled="true" title="Instagram · Ссылка пока не добавлена"><svg aria-hidden="true" width="25" height="25" viewBox="0 0 24 24" fill="currentColor"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.3"/></g><circle cx="17.6" cy="6.6" r="1.25"/></svg></a></div></div></section></main>
+<dialog><button id="closeBtn" aria-label="Закрыть">×</button><video controls playsinline></video><div id="caption"></div></dialog>
+<script>const {videos,photos,custom}={"videos":[{"url":"1.mp4","title":"Промо для Trapgladiator","description":"Вертикальный формат\nСъемка + Монтаж","cover":"1.jpg"},{"url":"2.mp4","title":"Для бренда \"Old to the new\"","description":"Вертикальный формат\nСъемка + Монтаж","cover":"2.jpg"},{"url":"3.mp4","title":"Обзор костюма для \"Levitacia\"","description":"Вертикальный формат\nСъемка + Монтаж","cover":"3.jpg"},{"url":"4.mp4","title":"Для бренда \"Levitacia\"","description":"Вертикальный формат\nСъемка + Монтаж","cover":"4.jpg"},{"url":"5.mp4","title":"Сниппет для исполнителя В АККУРАТ","description":"Вертикальный формат\nСъемка + Монтаж","cover":"5.jpg"},{"url":"6.mp4","title":"Свадебный рилс","description":"Вертикальный формат\nСъемка + Монтаж","cover":"6.jpg"},{"url":"7.mp4","title":"Трейлер Ветер Радости","description":"Режиссура + Съемка + Монтаж","cover":"7.jpg"},{"url":"8.mp4","title":"Интервью для Trapgladiator","description":"Вертикальный формат\nСъемка + Монтаж","cover":"8.jpg"}],"photos":[{"url":"portfolio-2.jpeg","title":"портрет 1"},{"url":"portfolio-3.jpeg","title":"портрет 2"},{"url":"portfolio-4.jpeg","title":"портрет 3"},{"url":"f3b53d08-523e-4a22-a61e-739c804d8678.jpg","size":289632,"title":"Trapgladiator 1"},{"url":"e052ff6b-c2b6-48c9-a395-37f475cf717d.jpg","size":226355,"title":"Trapgladiator 2"},{"url":"0a5e13ca-8241-4324-b845-bb36cc2f58e2.jpg","size":537674,"title":"Trapgladiator 3"},{"url":"c4810d65-181b-4a63-aec6-19e75a490a6c.jpg","size":132323,"title":"Trapgladiator 4"},{"url":"b4e65a94-6e4b-4a19-bfad-8f9cfe219218.jpg","size":1457166,"title":"Trapgladiator 5"},{"url":"bca8ea78-9b9c-4b83-8dda-7c1729bee270.jpg","size":1307353,"title":"Предметная съемка"},{"url":"ebac62c7-9855-4a61-8e06-4220d76d9ac9.jpg","size":2254972,"title":"Портрет Саша Сахар"}],"custom":null};
+const $=s=>document.querySelector(s), names=videos.map(x=>x.title),modal=$('dialog'),player=$('dialog video'),reduce=matchMedia('(prefers-reduced-motion: reduce)')
+let reel=false,current=0
+function vk(item){
+ player.pause();player.hidden=true
+ const frame=document.createElement('iframe')
+ frame.src=item.vk;frame.title=item.title;frame.allow='autoplay; fullscreen; encrypted-media; picture-in-picture'
+ frame.style='width:100%;height:100%;border:0';modal.append(frame)
+ $('#caption').textContent=item.title
+}
+function loadClip(i){
+ if(videos[i].vk)return vk(videos[i])
+ current=i
+ $('#caption').textContent=(reel?'Шоурил · ':'')+names[i]
+ player.src=videos[i].url
+ player.play().catch(()=>{})
+}
+function show(i,mix=false){
+ reel=mix
+ modal.showModal()
+ loadClip(i)
+ document.documentElement.requestFullscreen?.().catch(()=>{})
+}
+
+$('#all').hidden=videos.some(v=>v.vk);$('#all').onclick=()=>show(0,'full')
+function advance(){if(reel&&current<videos.length-1)loadClip(current+1);else if(reel)reel=false}
+player.onended=advance
+player.ontimeupdate=()=>{if(reel===true&&player.currentTime>=5){if(current===videos.length-1){player.pause();reel=false}else advance()}}
+$('#closeBtn').onclick=()=>modal.close()
+modal.onclose=()=>{modal.querySelector('iframe')?.remove();player.hidden=false;player.pause();if(document.fullscreenElement)document.exitFullscreen()}
+const tiles=names.map((n,i)=>{
+ const b=document.createElement('button')
+ b.style.setProperty('--x',[3.94,50,96.06][i]+'%')
+ if(videos[i].vk){
+ const card=document.createElement('span');card.className='poster'
+ card.style.background=videos[i].cover?'center/cover url("'+videos[i].cover+'")':'radial-gradient(ellipse at top left,#42434b,#111114)'
+ card.style.display='grid';card.style.placeItems='center'
+ if(!videos[i].cover)card.textContent='VK Видео'
+ b.append(card,document.createTextNode(n));b.onclick=()=>show(i)
+ if(videos[i].description){const t=document.createElement('small');t.textContent=videos[i].description;b.append(t)}
+ $('#cards').append(b)
+ if(i<3){const c=card.cloneNode(true);c.style.setProperty('--i',i-1);$('#inside').append(c)}
+ return b
+ }
+ b.innerHTML='<span class="poster"><video preload="none" muted playsinline loop src="'+videos[i].url+'"></video></span>';b.append(document.createTextNode(n))
+ const v=b.querySelector('video')
+ if(videos[i].cover)v.poster=videos[i].cover;v.preload=videos[i].cover?'none':'metadata';v.parentNode.style.background='#151515';v.style.opacity=1
+ v.onloadedmetadata=()=>{if(!v.poster&&v.paused)v.currentTime=Math.min(.3,v.duration/2)}
+ v.onplaying=()=>{if(!v.paused)v.classList.add('active')}
+ const stop=()=>{v.pause();v.classList.remove('active');if(v.poster)v.load()}
+ b.onmouseenter=()=>{if(!reduce.matches&&matchMedia('(hover:hover)').matches)v.play().catch(()=>{})}
+ b.onmouseleave=stop
+ b.onclick=()=>{stop();show(i)}
+ if(videos[i].description){const t=document.createElement('small');t.textContent=videos[i].description;b.append(t)}$('#cards').append(b)
+ const c=document.createElement('div')
+ c.className='poster';c.style.cssText=b.style.cssText;c.style.setProperty('--i',i-1)
+ if(i<3){c.style.background='#363638';c.append(v.cloneNode());$('#inside').append(c)}
+ return b
+})
+const stage=$('#stage'),folder=$('#folder'),clamp=x=>Math.min(1,Math.max(0,x))
+document.onpointermove=e=>{
+ if(reduce.matches||e.pointerType==='touch')return
+ let x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5
+ folder.style.setProperty('--shine',(50+x*100)+'%');folder.style.transform='rotateY('+x*8+'deg) rotateX('+(-y*7)+'deg)'
+ $('#glow').setAttribute('cx',.38+x*.88)
+ $('#glow').setAttribute('cy',.3+y*.88)
+}
+function scrollFrame(){
+ if(reduce.matches)return
+ const h=$('#hero').getBoundingClientRect(),s=stage.getBoundingClientRect()
+ const p=clamp((s.top-h.top-parseFloat(getComputedStyle($('#hero')).paddingTop))/(h.height-s.height-parseFloat(getComputedStyle($('#hero')).paddingTop)))
+ folder.style.setProperty('--p',p)
+ const q=clamp((1.23-p)*3.2)
+ tiles.forEach((b,i)=>{
+ let t=clamp((p-.52-Math.min(i,3)*.05)*3.2)
+ b.style.opacity=t; b.style.pointerEvents=t<.95?'none':'auto'
+ b.style.transform='translate('+((1.5-i)*22*(1-t))+'vw,'+(-s.height*.65*(1-t))+'px) rotate('+((i-1)*12*(1-t))+'deg) scale('+(t*.43+.57)+')'
+ })
+ $('#inside').style.opacity=q
+}
+addEventListener('scroll',scrollFrame,{passive:true});addEventListener('resize',scrollFrame);scrollFrame()
+
+const photo=document.createElement('button')
+photo.innerHTML='<span class="album"><span class="photoFolder"><svg width="35%" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="3"/><circle cx="11" cy="12" r="2"/><path d="M4 23l7-6 4 3 6-7 8 9"/></svg></span></span>Фото'
+$('#cards').append(photo)
+const gallery=document.createElement('dialog')
+gallery.id='gallery'
+gallery.setAttribute('aria-label','Фото')
+gallery.innerHTML='<div><h2>Фото</h2><p>В этой папке пока нет фотографий.</p><button>Закрыть</button></div>'
+document.body.append(gallery)
+gallery.querySelector('button').onclick=()=>gallery.close()
+photo.onclick=()=>gallery.showModal()
+tiles.push(photo)
+scrollFrame()
+
+
+const intro=document.getElementById('intro')
+function finishIntro(skip){
+ if(!intro.isConnected)return
+ if(skip) document.getElementById('rise').style.animationDelay='0s'
+ else document.getElementById('rise').style.animationDelay='1.9s'
+ intro.remove()
+ document.removeEventListener('keydown',introKey)
+}
+function introKey(e){if(e.key==='Escape'||e.key==='Tab')finishIntro(true)}
+document.addEventListener('keydown',introKey)
+document.getElementById('skipIntro').onclick=()=>finishIntro(true)
+intro.addEventListener('animationend',e=>{if(e.animationName==='fadeIntro')finishIntro(false)})
+if(reduce.matches||(location.hash&&location.hash!=='#home'))finishIntro(true)
+const light=document.createElement('dialog')
+light.style.cssText='background:#080809;padding:18px;text-align:center'
+document.body.append(light)
+let selected=0
+function view(i){
+ selected=(i+photos.length)%photos.length
+ const item=photos[selected]
+ light.innerHTML='<img style="width:100%;height:78svh;object-fit:contain"><p style="font-size:16px;margin:10px"></p><button>Назад</button>　 <button>Закрыть</button>　 <button>Далее</button>'
+ light.querySelector('img').src=item.url
+ light.querySelector('p').textContent=[item.title,item.description].filter(Boolean).join(' · ')
+ const buttons=light.querySelectorAll('button')
+ buttons[0].onclick=()=>view(selected-1);buttons[1].onclick=()=>light.close();buttons[2].onclick=()=>view(selected+1)
+ if(!light.open)light.showModal()
+}
+light.onkeydown=e=>{if(e.key==='ArrowRight')view(selected+1);if(e.key==='ArrowLeft')view(selected-1)}
+if(!photos.length)photo.remove();if(photos.length&&videos.length){
+ gallery.innerHTML='<section style="width:94vw;padding:26px 0"><div class="row"><h2>Фото</h2><button>Закрыть</button></div><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:15px;margin-top:25px"></div></section>'
+ gallery.querySelector('button').onclick=()=>gallery.close()
+ photos.forEach((f,i)=>{
+ const b=document.createElement('button'),img=new Image()
+ b.style='padding:0;border:none;border-radius:0'
+ img.src=f.url;img.alt=f.title;img.style='width:100%;height:260px;object-fit:cover'
+ b.append(img);b.onclick=()=>view(i);gallery.querySelector('section').lastChild.append(b)
+ })
+ photo.querySelector('.album').style.background='linear-gradient(#0005,#0006),url("'+photos[0].url+'") center/cover'
+}
+
+if(custom){
+ const reelButton=document.createElement('button')
+ reelButton.textContent='Смотреть шоурил'
+ reelButton.onclick=()=>{reel=false;modal.showModal();if(custom.vk)return vk(custom);player.src=custom.url;$('#caption').textContent='Шоурил';player.play().catch(()=>{})}
+ $('#works .row').append(reelButton)
+}
+if(!videos.length){
+ $('#all').hidden=true
+ photo.remove();tiles.length=0
+ $('#cards').classList.add('stills')
+ photos.forEach((f,i)=>{
+ const b=document.createElement('button'),img=new Image()
+ img.src=f.url;img.alt=f.title
+ b.append(img,document.createTextNode(f.title));if(f.description){const t=document.createElement('small');t.textContent=f.description;b.append(t)}
+ b.onclick=()=>view(i)
+ $('#cards').append(b)
+ if(i<3){
+ const c=document.createElement('div')
+ c.className='poster';c.style.setProperty('--i',i-1);c.style.background='none'
+ const preview=new Image();preview.src=f.url;preview.style='width:100%;height:100%;object-fit:cover'
+ c.append(preview);$('#inside').append(c)
+ }
+ })
+}
+</script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6d96ca8ad9abf48',t:'MTc5Nzg4MjcxNw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6d96ca8ad9abf48',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>
+
+
+
+
+
+
+
