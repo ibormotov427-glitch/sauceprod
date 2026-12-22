@@ -47,7 +47,7 @@ header{justify-content:flex-end;min-height:84px}
 .opening .brand{position:absolute;inset:0;background:var(--logo) center/contain no-repeat}
 .flash{position:absolute;top:42%;left:31%;width:180vmax;height:180vmax;border-radius:50%;background:radial-gradient(circle,#fff 0%,#f7faffee 10%,#d1e2ff88 32%,transparent 68%);animation:lens .77s 1.46s both}
 .flash:before{content:'';position:absolute;inset:49.92% 20%;background:linear-gradient(90deg,transparent,white,transparent);filter:blur(2px)}
-#skipIntro{position:absolute;bottom:max(4vh,24px);right:4vw;padding:12px 18px;font-size:14px;color:#ddd;border:1px solid #ffffff40;border-radius:40px;background:#1118}
+
 @keyframes develop{from{opacity:0;filter:blur(10px)}to{opacity:1;filter:blur(0)}}
 @keyframes focusLogo{from{transform:perspective(900px) rotateY(-19deg) rotateX(7deg) scale(1.13)}to{transform:perspective(900px) rotateY(0deg) rotateX(0deg) scale(1)}}
 @keyframes lens{0%{opacity:0;transform:translate(-50%,-50%) scale(.008)}35%{opacity:1;transform:translate(-50%,-50%) scale(.06)}62%{opacity:.94;transform:translate(-50%,-50%) scale(1.4)}100%{opacity:0;transform:translate(-50%,-50%) scale(2)}}
@@ -67,7 +67,7 @@ header{justify-content:flex-end;min-height:84px}
 .stills button:hover img{filter:brightness(1.16)}
 @media(max-width:700px){#cards.stills button:nth-child(n){grid-column:span 12;margin-bottom:18px}}
 #cards button{overflow-wrap:anywhere}#cards small{margin:.4em 0;font-size:16px}#cards .poster video,#inside video{object-fit:cover}#works .row{flex-wrap:wrap;gap:15px}.poster{transition:filter .3s,transform .3s}button:hover .poster{filter:brightness(1.15);transform:translateY(-3px)}#services .service{font-size:1.35em;padding:.75em 0;border-bottom:1px solid #333}</style>
-<body id="home"><div id="intro"><div class="opening" aria-hidden="true"><i class="brand"></i><i class="flash"></i></div><button id="skipIntro">Пропустить</button></div><header><a href="#home" aria-label="Главная"><span class="brand" aria-hidden="true"></span></a>
+<body id="home"><div id="intro"><div class="opening" aria-hidden="true"><i class="brand"></i><i class="flash"></i></div></div><header><a href="#home" aria-label="Главная"><span class="brand" aria-hidden="true"></span></a>
 <nav><a href="#home" class="selected">Главная</a><a href="#works">Работы</a><a href="#about">Обо мне</a><a href="#contact">Контакты</a></nav><a href="#contact">Обсудить съёмку ↗</a></header>
 <main><section id="hero"><div id="stage"><div id="rise"><div id="folder">
 <svg viewBox="0 0 1254 810"><defs><clipPath id="back"><path d="M276 610V191Q276 164 304 164H750Q760 164 767 145Q772 127 792 127H947Q976 127 976 156V610Z"/></clipPath></defs><image href="portfolio-0.png" width="1254" height="1254" clip-path="url(#back)"/><rect x="279" y="266" width="695" height="345" fill="#222225"/></svg>
@@ -192,7 +192,7 @@ function finishIntro(skip){
 }
 function introKey(e){if(e.key==='Escape'||e.key==='Tab')finishIntro(true)}
 document.addEventListener('keydown',introKey)
-document.getElementById('skipIntro').onclick=()=>finishIntro(true)
+
 intro.addEventListener('animationend',e=>{if(e.animationName==='fadeIntro')finishIntro(false)})
 if(reduce.matches||(location.hash&&location.hash!=='#home'))finishIntro(true)
 const light=document.createElement('dialog')
